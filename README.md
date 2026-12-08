@@ -24,8 +24,7 @@ Enjoying the Elixir world and Zig.
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ndrean&hide=java,html,css&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
-[![N Drean's GitHub stats]([https://github-readme-stats.vercel.app/api?username=ndrean])
-
+[![NDrean's GitHub stats](https://github-stats-extended.vercel.app/api?username=ndrean&theme=radical)](https://github.com/stats-organization/github-stats-extended)
 
 
 <!--
