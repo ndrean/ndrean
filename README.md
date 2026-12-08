@@ -19,6 +19,10 @@ Enjoying the Elixir world and Zig.
 
 ---
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=ndrean&repo=ndrean%2FZeBridge&show_owner=true&theme=gruvbox_light)](https://github.com/ndrean/ZeBridge)
+
+---
+
 
 ## &#x1f4c8; My GitHub Stats
 
