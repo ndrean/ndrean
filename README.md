@@ -21,6 +21,11 @@ Enjoying the Elixir world and Zig.
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=ndrean&repo=ndrean%2FZeBridge&show_owner=true&theme=gruvbox_light)](https://github.com/ndrean/ZeBridge)
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=ndrean&repo=dwyl%2Fimgup&show_owner=true&theme=shadow_green)](https://github.com/dwyl/imgup)
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=ndrean&repo=dwyl%2FPWA-Liveview&show_owner=true&theme=shadow_red)](https://github.com/dwyl/PWA-Liveview)
+
+
 ---
 
 
